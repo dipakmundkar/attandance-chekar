@@ -1,0 +1,2 @@
+dirfastapi
+uvicorn[standard]

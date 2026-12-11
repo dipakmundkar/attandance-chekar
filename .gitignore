@@ -1,0 +1,11 @@
+node_modules/
+backend/attendance.db
+backend/app/face_data/
+venv/
+.env
+.env.local
+__pycache__/
+*.pyc
+.next/
+dist/
+build/
